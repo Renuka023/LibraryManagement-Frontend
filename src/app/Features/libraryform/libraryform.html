@@ -1,0 +1,143 @@
+
+<div class="book-page">
+
+  <div class="book-container">
+
+    <div class="book-header">
+      <div class="library-icon">♛</div>
+      <p class="brand-name">THE ROYAL LIBRARY</p>
+      <h1>Book <span>Issue Form</span></h1>
+      <p>Enter student and book details</p>
+    </div>
+
+    <form [formGroup]="bookForm" (ngSubmit)="onSubmit()">
+
+      <div class="form-grid">
+
+        <div class="form-group">
+          <label>Student Name</label>
+          <input type="text" formControlName="studentName"
+                 placeholder="Enter student name">
+        </div>
+
+        <div class="form-group">
+          <label>Student ID</label>
+          <input type="number" formControlName="studentId"
+                 placeholder="Enter student ID">
+        </div>
+
+<!-- Department Checkbox -->
+<div class="form-group">
+  <label>Department</label>
+
+  <div class="checkbox-group">
+
+    <label>
+      <input type="checkbox" value="Computer Science"
+        [checked]="bookForm.get('department')?.value === 'Computer Science'"
+        (change)="onDepartmentChange($event)">
+      Computer Science
+    </label>
+
+    <label>
+      <input type="checkbox" value="Information Technology"
+        [checked]="bookForm.get('department')?.value === 'Information Technology'"
+        (change)="onDepartmentChange($event)">
+      Information Technology
+    </label>
+
+    <label>
+      <input type="checkbox" value="Commerce"
+        [checked]="bookForm.get('department')?.value === 'Commerce'"
+        (change)="onDepartmentChange($event)">
+      Commerce
+    </label>
+
+    <label>
+      <input type="checkbox" value="Mathematics"
+        [checked]="bookForm.get('department')?.value === 'Mathematics'"
+        (change)="onDepartmentChange($event)">
+      Mathematics
+    </label>
+
+    <label>
+      <input type="checkbox" value="English"
+        [checked]="bookForm.get('department')?.value === 'English'"
+        (change)="onDepartmentChange($event)">
+      English
+    </label>
+
+  </div>
+</div>
+<!-- Gender Radio Button -->
+<div class="form-group">
+  <label>Gender</label>
+
+  <div class="radio-group">
+    <label>
+      <input type="radio" formControlName="gender" value="Male">
+      Male
+    </label>
+
+    <label>
+      <input type="radio" formControlName="gender" value="Female">
+      Female
+    </label>
+
+    <label>
+      <input type="radio" formControlName="gender" value="Other">
+      Other
+    </label>
+  </div>
+</div>
+
+        <div class="form-group">
+          <label>Book Name</label>
+          <input type="text" formControlName="bookName"
+                 placeholder="Enter book name">
+        </div>
+
+        <div class="form-group">
+          <label>Book ID</label>
+          <input type="number" formControlName="bookId"
+                 placeholder="Enter book ID">
+        </div>
+
+        
+
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" formControlName="phoneNumber"
+                 placeholder="Enter phone number">
+        </div>
+
+        <div class="form-group">
+          <label>Book Issued On</label>
+          <input type="date" formControlName="bookIssuedOn">
+        </div>
+
+        <div class="form-group">
+          <label>Due Date</label>
+          <input type="date" formControlName="dueDate">
+        </div>
+
+        <div class="form-group">
+          <label>Issued By</label>
+          <input type="text" formControlName="issuedBy"
+                 placeholder="Enter librarian name">
+        </div>
+
+      </div>
+
+      
+      <button type="submit" class="submit-btn">
+        ISSUE BOOK <span>→</span>
+      </button>
+
+    </form>
+
+    <p class="footer-text">THE WORLD OF KNOWLEDGE AWAITS</p>
+
+  </div>
+
+</div>

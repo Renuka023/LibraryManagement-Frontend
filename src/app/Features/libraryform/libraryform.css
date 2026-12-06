@@ -1,0 +1,190 @@
+
+.book-page {
+  min-height: 100vh;
+  padding: 30px 20px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #06152e, #102e59, #07172e);
+}
+
+.book-container {
+  width: 850px;
+  max-width: 100%;
+  padding: 35px 40px;
+  background: #102644;
+  border: 1px solid #668bb8;
+  border-radius: 8px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}
+
+.book-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.library-icon {
+  font-size: 38px;
+  color: #a9c9ed;
+}
+
+.brand-name {
+  color: #a9c9ed;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin: 8px 0;
+}
+
+.book-header h1 {
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: normal;
+  margin: 15px 0 8px;
+}
+
+.book-header h1 span {
+  color: #8db7e9;
+  font-style: italic;
+}
+
+.book-header > p:last-child {
+  color: #b5c6dc;
+  font-size: 13px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  color: #b5d0f0;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 13px;
+  box-sizing: border-box;
+  background: #091b33;
+  border: 1px solid #42648b;
+  border-radius: 4px;
+  color: white;
+  outline: none;
+  font-size: 13px;
+}
+
+.form-group input::placeholder {
+  color: #8299b5;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #9fc8f5;
+  box-shadow: 0 0 5px rgba(141, 183, 233, 0.2);
+}
+
+.form-group select option {
+  background: #102644;
+  color: white;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  margin-top: 5px;
+  background: #7eabe0;
+  color: #07172e;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #b3d3f5;
+}
+
+.submit-btn span {
+  margin-left: 10px;
+}
+
+.footer-text {
+  text-align: center;
+  color: #91a9c7;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 25px;
+}
+.checkbox-group,
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.checkbox-group label,
+.radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.checkbox-group input,
+.radio-group input {
+  accent-color: #b38b45;
+  width: 16px;
+  height: 16px;
+}
+.checkbox-group {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+}
+
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.checkbox-group input {
+  width: auto;
+  margin: 0;
+  accent-color: #c5a059;
+}
+
+@media (max-width: 600px) {
+  .book-container {
+    padding: 25px 18px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .book-header h1 {
+    font-size: 26px;
+  }
+}

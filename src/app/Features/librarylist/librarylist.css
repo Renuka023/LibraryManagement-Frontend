@@ -1,0 +1,190 @@
+
+.library-page {
+  min-height: 100vh;
+  padding: 35px 25px;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #06152e, #102e59, #07172e);
+}
+
+.library-container {
+  width: 100%;
+  max-width: 1450px;
+  margin: auto;
+  padding: 30px;
+  box-sizing: border-box;
+  background: #102644;
+  border: 1px solid #668bb8;
+  border-radius: 8px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.brand-name {
+  color: #a9c9ed;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 10px;
+}
+
+.page-header h1 {
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: normal;
+  margin: 0;
+}
+
+.page-header h1 span {
+  color: #8db7e9;
+  font-style: italic;
+}
+
+.subtitle {
+  color: #b5c6dc;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.add-btn {
+  padding: 13px 22px;
+  background: #7eabe0;
+  color: #07172e;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background: #b3d3f5;
+}
+.header-buttons {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.logout-btn {
+  background: transparent;
+  color: #c5a059;
+  border: 1px solid #c5a059;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.logout-btn:hover {
+  background: #c5a059;
+  color: #000;
+}
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #42648b;
+  border-radius: 5px;
+}
+
+table {
+  width: 100%;
+  min-width: 1250px;
+  border-collapse: collapse;
+  background: #091b33;
+}
+
+thead {
+  background: #193b63;
+}
+
+th {
+  color: #b5d0f0;
+  font-size: 11px;
+  letter-spacing: 1px;
+  padding: 17px 13px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+td {
+  color: #e0e9f5;
+  font-size: 13px;
+  padding: 15px 13px;
+  border-bottom: 1px solid #294666;
+  white-space: nowrap;
+}
+
+tbody tr {
+  transition: 0.2s;
+}
+
+tbody tr:hover {
+  background: #163454;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background: #7eabe0;
+  color: #07172e;
+}
+
+.edit-btn:hover {
+  background: #b3d3f5;
+}
+
+.delete-btn {
+  background: #a94f5b;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #cf6874;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 35px;
+  color: #a9c9ed;
+  font-size: 15px;
+}
+
+@media (max-width: 768px) {
+  .library-page {
+    padding: 15px 10px;
+  }
+
+  .library-container {
+    padding: 20px 12px;
+  }
+
+  .page-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .page-header h1 {
+    font-size: 26px;
+  }
+}
